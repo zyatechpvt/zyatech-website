@@ -1,0 +1,11 @@
+---
+description: Homepage section vertical spacing — use section-stack when adding gap between sections
+globs: src/app/**/*.tsx
+alwaysApply: false
+---
+
+# Section spacing
+
+- Default gap between top-level blocks on the homepage: `space-y-10` on `<main>`.
+- When the user asks for **more spacing between specific sections**, wrap those adjacent sections in a container with the `section-stack` class (`space-y-14` in `globals.css`).
+- Do not change global `space-y-10` unless they ask for sitewide spacing; only group the sections they name into `section-stack` (or extend an existing `section-stack` wrapper).
