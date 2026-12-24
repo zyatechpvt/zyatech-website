@@ -4,6 +4,8 @@ import { ProjectCard } from "@/components/project-card";
 import { Badge } from "@/components/ui/badge";
 import { CinematicSection } from "@/components/cinematic-section";
 import { HeroTagline } from "@/components/hero-tagline";
+import { PartnersSection } from "@/components/partners-section";
+import { TeamSection } from "@/components/team-section";
 import { ProcessSection } from "@/components/process-section";
 import { getAuthorData, getProjects } from "@/lib/data";
 import { PortableText } from "@portabletext/react";
@@ -108,6 +110,8 @@ export default async function Page() {
           </div>
         </div>
       </section>
+      <PartnersSection />
+      <TeamSection />
       <section id="contact">
         <div className="grid items-center justify-center gap-4 px-4 text-center md:px-6 w-full py-12">
           <BlurFade delay={BLUR_FADE_DELAY * 9}>
